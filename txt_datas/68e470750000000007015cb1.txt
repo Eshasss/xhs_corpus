@@ -1,0 +1,24 @@
+笔记id: 68e470750000000007015cb1
+笔记url: https://www.xiaohongshu.com/explore/68e470750000000007015cb1?xsec_token=ABsL-RtXdgwby8RnDWLeB4O1qsM4CYRHoNZKVznr-buvk=
+笔记类型: 图集
+用户id: 5abdf45911be1031c995ad6d
+用户主页url: https://www.xiaohongshu.com/user/profile/5abdf45911be1031c995ad6d
+昵称: 二拾貮
+头像url: https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31mk2gtd6ks604a4288q5jbbdpmpvrv8
+标题: 俄罗斯取消漫游后断网（附无网温馨提示）
+描述: 估计又是无人机事情吧，俄罗斯临时取消外国卡的漫游，导致外国卡没网络了，目前亲测可临时解决的办法是联通办法：
+1、到联通App找到漫游专区，订购俄罗斯流量；
+2、再到网络设置里找到自动网络运营商，取消自动选择，手动选择Tele2的4g，注册后就能正常使用了；
+3、即使能上网，但部分俄罗斯app也受到了限制，如yandex go和map，有网的情况下，也无法加载到地图，很难定位，大家最好去机场时，在酒店用wifi定位打车；
+4、机场及其周边，只要是外地卡，漫游和上网功能全部都不行，去机场候机就等同于断网了
+#俄罗斯[话题]# #俄罗斯网络[话题]# #俄罗斯上网[话题]# #俄罗斯漫游[话题]#
+点赞数量: 26
+收藏数量: 19
+评论数量: 24
+分享数量: 27
+视频封面url: None
+视频地址url: None
+图片地址url列表: ['http://sns-webpic-qc.xhscdn.com/202510180319/ce8b87b5b050ef9d1ea1493d451c34f9/1040g2sg31nef2vci52dg4a4288q5jbbd6bd4qqg!nd_dft_wlteh_webp_3', 'http://sns-webpic-qc.xhscdn.com/202510180319/24bdc65e4a319c1e797dfdcdfdbd0522/notes_pre_post/1040g3k031naouved4u604a4288q5jbbdmuepf2o!nd_dft_wlteh_webp_3', 'http://sns-webpic-qc.xhscdn.com/202510180319/521897dd6dce17f38c4e1474f2f3e118/1040g00831nh6ghht4q6g4a4288q5jbbdpjihrto!nd_dft_wlteh_webp_3', 'http://sns-webpic-qc.xhscdn.com/202510180319/2c400d96b8a62fb25a0a4754d83ed729/notes_pre_post/1040g3k031naouv7h4u604a4288q5jbbd6ti42vg!nd_dft_wlteh_webp_3', 'http://sns-webpic-qc.xhscdn.com/202510180319/d10392004ec4cc8ad7ec518f35f95607/notes_pre_post/1040g3k031naouved4u6g4a4288q5jbbdcna6gog!nd_dft_wgth_webp_3', 'http://sns-webpic-qc.xhscdn.com/202510180319/695f7af0700478dda7b932270adec210/1040g00831nh6ghht4q5g4a4288q5jbbdp4ptlk0!nd_dft_wlteh_webp_3']
+标签: ['俄罗斯', '俄罗斯网络', '俄罗斯上网', '俄罗斯漫游']
+上传时间: 2025-10-07 04:44:21
+ip归属地: 广东

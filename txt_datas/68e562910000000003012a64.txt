@@ -1,0 +1,29 @@
+笔记id: 68e562910000000003012a64
+笔记url: https://www.xiaohongshu.com/explore/68e562910000000003012a64?xsec_token=ABDurhjro5_My71gsW-vO5LeJwVdAWDEorULnmZZQh9A8=
+笔记类型: 图集
+用户id: 5b62ea8e11be1036993446dc
+用户主页url: https://www.xiaohongshu.com/user/profile/5b62ea8e11be1036993446dc
+昵称: 想发表10篇SCI
+头像url: https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31nj2b82bmg6g4a8atdl8shmsckd4v58
+标题: 俄罗斯电信卡收不到验证码攻略（侥幸）
+描述: 关闭俄罗斯手机卡（在成功注册以后可以重新打开）
+关闭wifi（连接wifi）
+把手机卡的运营商从自动选取改为beeline或tele2或其他运营商
+注册成功后不要反复重新注册（每次注册可能会延长等待时间）
+等待24小时
+然后收到验证码
+但是，beeline它会自己抽风，突然无信号，一格也没有，然后时间刷新[呃R]
+如果在期间提示无服务可改为在tele2 4G上注册
+我切换后昨天需要接收的验证码嗖嗖的都收到了
+（仅作为个人成功经验分享不保证一定成功，可能具有侥幸因素不具备广泛传播条件，并未因此获利，如果没能收到短信请不要骂我）
+#电话卡[话题]# #俄罗斯切断国际漫游[话题]# #收不到验证码[话题]##莫斯科断网[话题]#
+点赞数量: 93
+收藏数量: 79
+评论数量: 97
+分享数量: 56
+视频封面url: None
+视频地址url: None
+图片地址url列表: ['http://sns-webpic-qc.xhscdn.com/202510180318/72376907cf80b9bf44fb468a4400c506/1040g2sg31nbmf5colmdg4a8atdl8shmsbpcqbt0!nd_dft_wlteh_webp_3']
+标签: ['电话卡', '俄罗斯切断国际漫游', '收不到验证码', '莫斯科断网']
+上传时间: 2025-10-07 21:57:21
+ip归属地: 俄罗斯
